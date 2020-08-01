@@ -1,0 +1,4 @@
+Ürün güncellemede creat cshtlnin aynısını aldık üstüne value="@Model.Name" ,value="@Model.Price" ekledik daha sonra productrepostiyrye gelip güncelleme operasyonlarımızı yazdık içeride olan bilgiler dışarıdan gelen bilgilerle değişecek.
+bunun için cshtmlde idde olması lazım çünkü içeriye denk gelecek bir productid olması gerekir bunu gizli alan olarak tanımladım bu halde güncellersem herşey okey produt id içerdeki id ile karşılaşır daha sonra diğer bilgilerde dierleriyle ve güncellenir. tabi son olarak productcontte ProductRepository.EditProduct(p);
+            return RedirectToAction("list");
+işlemi yapmam gerekir.
